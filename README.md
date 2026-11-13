@@ -1,6 +1,6 @@
 # Lagoon
 
-Aesthetic cool teal-to-lavender theme for VS Code and JetBrains IDEs (WebStorm, IntelliJ IDEA, PyCharm, …) with **Dark** and **Light** variants.
+Aesthetic cool teal-to-lavender theme for VS Code, Visual Studio and JetBrains IDEs (WebStorm, IntelliJ IDEA, PyCharm, …) with **Dark** and **Light** variants.
 
 - **Lagoon Dark** — near-black cool background, lavender keywords, soft-blue functions, muted-green strings, whitish properties, dim variables. Tuned for low eye strain (low contrast).
 - **Lagoon Light** — airy teal background, saturated tokens in the same hue family.
@@ -20,6 +20,14 @@ Requires a 2025.3+ IDE. The plugin bundles a UI theme (built on Islands) and a m
 3. *Settings → Appearance & Behavior → Appearance → Theme* → **Lagoon Dark** or **Lagoon Light**.
 
 JetBrains highlights code with its own semantic keys rather than TextMate scopes, so a few VS Code distinctions have no equivalent: `return`/flow keywords use the regular keyword color, and bracket-pair colorization is not part of the theme.
+
+### Visual Studio (2022+)
+
+1. Build the VSIX: `bash visualstudio/build.sh` → `visualstudio/dist/lagoon-theme-<version>.vsix` (needs a JDK for the `jar` tool).
+2. Double-click the `.vsix` and restart Visual Studio.
+3. *Tools → Theme* → **Lagoon Dark** or **Lagoon Light**.
+
+The `.pkgdef` files were generated from `themes/*.json` with [microsoft/theme-converter](https://github.com/microsoft/theme-converter); re-run it after changing the VS Code themes, then run `python visualstudio/vs2026.py` to add the Visual Studio 2026 shell and C# colors the converter doesn't cover.
 
 ## Screenshots
 
