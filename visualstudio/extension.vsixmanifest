@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Id="8be45064-1bbb-4deb-bc38-f1a8e09209b2" Version="1.0.2" Language="en-US" Publisher="Skaikru0518" />
+    <Identity Id="8be45064-1bbb-4deb-bc38-f1a8e09209b2" Version="1.0.2" Language="en-US" Publisher="Peter Dobi" />
     <DisplayName>Lagoon Theme</DisplayName>
     <Description xml:space="preserve">Aesthetic teal-to-lavender theme with Dark and Light variants. Port of the Lagoon theme for VS Code.</Description>
     <MoreInfo>https://github.com/Skaikru0518/lagoon-theme</MoreInfo>
